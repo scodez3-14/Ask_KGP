@@ -1,8 +1,8 @@
 pinecone
 sentence-transformers
-streamlit
 beautifulsoup4
 requests
-openai
-dotenv
+python-dotenv
 groq
+flask
+flask-cors

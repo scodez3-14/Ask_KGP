@@ -1,1 +1,8 @@
 .env
+__pycache__/
+*.pyc
+all_chunks/
+backend/all_soc_chunks/
+my-app/node_modules/
+my-app/.next/
+.DS_Store
